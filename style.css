@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.btn{
+    width: 15rem;
+    /* padding: 1rem; */
+    height: 15rem;
+    background-size: 10rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 100% !important;
+    border: 1px solid gray !important;
+    transition: 0.4s ease !important;
+}
+.btn:hover{
+     border: 5px solid gray !important;
+
+}
+#stone{
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc2HuD_RD_fQnKCP43G2cNB4J2P1fUkAT8Qg&s);
+}
+#paper{
+     background-image: url(https://media.geeksforgeeks.org/wp-content/uploads/20210705223645/paper.jpeg);
+}
+#scissor{
+     background-image: url(https://i.pinimg.com/474x/67/eb/fd/67ebfd32e898b4ec3ae4e59ae33832c8.jpg);
+}
+.score-container{
+    /* margin-top: 5rem !important; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.u-score{
+    /* background-color: white; */
+    background-color: rgb(0, 68, 255);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+.com-score{
+    background-color: rgb(27, 200, 0);
+        padding: 1rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+.com-score h3,.u-score h3{
+    font-weight: bold;
+}
